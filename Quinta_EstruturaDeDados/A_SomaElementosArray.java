@@ -1,4 +1,4 @@
-package Quinta1902;
+package Quinta_EstruturaDeDados;
 
 public class A_SomaElementosArray {
     public static void main(String[] args) {
