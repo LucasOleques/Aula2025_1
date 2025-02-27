@@ -1,4 +1,4 @@
-package Sexta_EstruturaDeDados;
+package Quinta_EstruturaDeDados.Aula1.Pilhas;
 
 /*
 Inverter uma String usando Pilha

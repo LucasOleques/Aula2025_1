@@ -1,4 +1,4 @@
-package Quinta_EstruturaDeDados;
+package Quinta_EstruturaDeDados.Aula1.Arrays;
 
 public class A_SomaElementosArray {
     public static void main(String[] args) {

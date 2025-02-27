@@ -1,4 +1,4 @@
-package Quinta_EstruturaDeDados;
+package Quinta_EstruturaDeDados.Aula1.Arrays;
 
 public class C_MaiorNumeroArray {
     public static void main(String[] args) {
